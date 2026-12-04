@@ -19,8 +19,7 @@ shortcut. You will be asked for your `sudo` password once, to install two small 
 
 ## Update
 
-The app checks for updates when it starts (Auto-update switch in the footer) and has a
-**Check for updates** button. Nothing to do by hand.
+The app checks for updates every time it starts. Nothing to do by hand.
 
 ## What is in this repository
 
@@ -30,7 +29,7 @@ The app checks for updates when it starts (Auto-update switch in the footer) and
 | `update.sh` | Used by the app to update itself |
 | `doinstall.sh` | Installs dependencies and the desktop shortcut |
 | `MT_BROKER_LIST.txt` | Broker download list shown in **Install MT** |
-| `releases/latest.txt` | Name of the newest release folder (e.g. `v1.3`) |
+| `releases/latest.txt` | Name of the newest release folder (e.g. `v1.0`) |
 | `releases/vX.Y/` | One folder per version: `mtml-linux-x86_64.tar.gz` + `.sha256` |
 
 ## Broker list (`MT_BROKER_LIST.txt`)
