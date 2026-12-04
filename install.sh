@@ -33,6 +33,7 @@ fi
 
 tar -xzf "$TMP/release.tar.gz" -C "$TARGET"
 echo "$TAG" > "$TARGET/.release_version"
+sha256sum "$TMP/release.tar.gz" | cut -d' ' -f1 > "$TARGET/.release_sha"
 
 chmod +x "$TARGET/update.sh" "$TARGET/doinstall.sh" 2>/dev/null || true
 echo "=== Running setup ==="
